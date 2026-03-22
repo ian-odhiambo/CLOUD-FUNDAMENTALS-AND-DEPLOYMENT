@@ -44,8 +44,3 @@ connectDB().then(() =>{
 });
 
 });
-
-
-//THIS IS A CONNECTION STING THAT I WILL USE
-
-//mongodb+srv://odhiamboian096_db_user:TNp5WzEzgJ3zq35m@cluster0.wh3i2kw.mongodb.net/?appName=Cluster0
