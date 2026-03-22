@@ -1,0 +1,22 @@
+{
+  "name": "mern-thinkboard-2",
+  "version": "1.0.0",
+  "description": "this is a complete mern stack application that helps you document anything in form of notes that you would like t review later. While at it someone can also be able to make changes",
+  "main": "index.js",
+  "scripts": {
+    "build": "npm install --prefix BACKEND && npm install --prefix FRONTEND && npm run build --prefix FRONTEND",
+    "start": "npm run start --prefix BACKEND"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ian-odhiambo/CLOUD-FUNDAMENTALS-AND-DEPLOYMENT.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ian-odhiambo/CLOUD-FUNDAMENTALS-AND-DEPLOYMENT/issues"
+  },
+  "homepage": "https://github.com/ian-odhiambo/CLOUD-FUNDAMENTALS-AND-DEPLOYMENT#readme"
+}
