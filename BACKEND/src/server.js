@@ -49,7 +49,7 @@ app.use("/api/v1/notes", notesRoutes);
   // app.get('/:path(.*)', (req, res) => {
   //   res.sendFile(path.join(__dirname, '../FRONTEND/dist/index.html'));
   // });
-}
+// }
 
 
 connectDB().then(() =>{
