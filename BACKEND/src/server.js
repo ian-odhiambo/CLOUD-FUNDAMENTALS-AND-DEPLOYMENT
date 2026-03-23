@@ -44,12 +44,12 @@ app.use(rateLimiter);
 
 app.use("/api/v1/notes", notesRoutes);
 
-if (process.env.NODE_ENV === "production") {
-  app.use(express.static(path.join(__dirname, "../FRONTEND/dist")));
-  app.get('/:path(.*)', (req, res) => {
-    res.sendFile(path.join(__dirname, '../FRONTEND/dist/index.html'));
-  });
-}
+// if (process.env.NODE_ENV === "production") {
+  // app.use(express.static(path.join(__dirname, "../FRONTEND/dist")));
+  // app.get('/:path(.*)', (req, res) => {
+  //   res.sendFile(path.join(__dirname, '../FRONTEND/dist/index.html'));
+  // });
+// }
 
 
 connectDB().then(() =>{
